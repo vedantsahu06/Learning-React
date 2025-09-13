@@ -1,0 +1,21 @@
+.container{
+    width:250px;
+    height: 40vh;
+    background-color: aliceblue;
+    border-radius: 20px;
+    margin: 20px;
+    padding:10px 25px;
+}
+
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.items{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

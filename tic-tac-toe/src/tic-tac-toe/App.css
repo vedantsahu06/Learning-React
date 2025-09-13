@@ -1,0 +1,22 @@
+.board-row{
+    display: flex;
+    /* margin: 20px; */
+    /* padding: 10px; */
+}
+.board-sq{
+    border: 1px solid black;
+}
+.square{
+    height: 50px;
+    width: 200px;
+    display: flex;
+    border: 1px solid black;
+    justify-content: center;
+    align-items: center;
+}
+/* .board{
+   margin: 100px;
+   justify-content: center;
+   align-items: center;
+   display: flexbox;
+} */
